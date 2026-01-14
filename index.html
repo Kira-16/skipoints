@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Ski Point Outdoor - Palandöken Kayak Merkezi'nde profesyonel kayak ve snowboard ekipman kiralama. Ejder3200'de en iyi fiyatlarla kayak deneyimi.">
+    <title>Ski Point Outdoor | Premium Kayak Ekipman Kiralama</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/logo.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Loader -->
+    <div class="loader-overlay" id="loader">
+        <img src="images/logo.png" alt="Ski Point" class="loader-logo">
+        <div class="loader-bar">
+            <div class="loader-bar-fill"></div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-logo">
+                <img src="images/logo.png" alt="Ski Point Outdoor">
+            </a>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#pricing" class="nav-link" data-i18n="nav.prices">Fiyatlar</a></li>
+                <li><a href="skipass.html" class="nav-link" data-i18n="nav.skipass">Ski Pass</a></li>
+                <li><a href="#campaigns" class="nav-link" data-i18n="nav.campaigns">Kampanyalar</a></li>
+                <li><a href="piste-durumu.html" class="nav-link highlight" data-i18n="nav.pisteStatus">Pist Durumu</a>
+                </li>
+                <li><a href="#contact" class="nav-link" data-i18n="nav.contact">İletişim</a></li>
+            </ul>
+
+            <div class="nav-right">
+                <div class="lang-selector">
+                    <span class="lang-btn active" onclick="setLanguage('tr')">TR</span>
+                    <span class="lang-sep">|</span>
+                    <span class="lang-btn" onclick="setLanguage('en')">EN</span>
+                    <span class="lang-sep">|</span>
+                    <span class="lang-btn" onclick="setLanguage('ru')">RU</span>
+                </div>
+                <div class="nav-toggle" id="navToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Status Widget -->
+    <div class="status-widget glass-card" id="statusWidget">
+        <div class="status-header">
+            <span class="status-dot open" id="statusDot"></span>
+            <span data-i18n="status.header">EJDER3200 DURUMU</span>
+        </div>
+        <div class="status-value open" id="statusText" data-i18n="status.open">AÇIK</div>
+        <a href="piste-durumu.html" class="status-link" data-i18n="status.check">
+            Detayları Gör <i class="fa-solid fa-arrow-right"></i>
+        </a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <img src="images/hero-bg.png" alt="Kayak Deneyimi">
+        </div>
+        <div class="container hero-content">
+            <div class="hero-badge">
+                <span class="dot"></span>
+                <span data-i18n="hero.badge">2025-2026 Sezonu Açık</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="line-1" data-i18n="hero.line1">Profesyonel Ekipman Kiralama</span>
+                <span class="line-2" data-i18n="hero.line2">Kayağın Zirvesi</span>
+            </h1>
+            <p class="hero-subtitle" data-i18n="hero.subtitle">
+                Ejder3200'de en kaliteli kayak ve snowboard ekipmanlarıyla unutulmaz bir kış deneyimi yaşayın.
+            </p>
+            <div class="hero-actions">
+                <a href="#pricing" class="btn btn-primary" data-i18n="hero.cta">
+                    <i class="fa-solid fa-skiing"></i> Fiyatları Gör
+                </a>
+                <a href="https://wa.me/905433978825" class="btn btn-whatsapp">
+                    <i class="fa-brands fa-whatsapp"></i> <span data-i18n="hero.whatsapp">Hemen Rezervasyon</span>
+                </a>
+                <a href="https://www.instagram.com/skipointoutdoor?igsh=MTN0eHdnaHFpN281Yg==" class="btn btn-instagram"
+                    target="_blank">
+                    <i class="fa-brands fa-instagram"></i> <span data-i18n="hero.instagram">Instagram</span>
+                </a>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span data-i18n="hero.scroll">Keşfet</span>
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Showcase Section -->
+    <section class="section showcase-section" id="showcase">
+        <div class="container">
+            <div class="showcase-grid">
+                <div class="showcase-content">
+                    <span class="showcase-badge" data-i18n="showcase.badge">PALANDÖKEN HAZIR</span>
+                    <h2 class="showcase-title" data-i18n="showcase.title">Zirvede Fark Yarat</h2>
+                    <p class="showcase-desc" data-i18n="showcase.desc">Detaylı hazırlık ve uzmanlıkla şekillenen
+                        ekipmanlar, kayakta konfor ve akıcılığı bir araya getirir.</p>
+                    <div class="showcase-nav">
+                        <button class="showcase-nav-btn" onclick="prevShowcaseSlide()">
+                            <i class="fa-solid fa-chevron-left"></i>
+                        </button>
+                        <button class="showcase-nav-btn" onclick="nextShowcaseSlide()">
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="showcase-images">
+                    <div class="showcase-img-wrapper">
+                        <img src="images/skier-1.png" alt="Kayak Aksiyonu" class="showcase-img">
+                    </div>
+                    <div class="showcase-img-wrapper">
+                        <img src="images/skier-2.png" alt="Kayak Aksiyonu" class="showcase-img">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="section" id="pricing">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="pricing.title">Ekipman Kiralama</h2>
+                <p class="section-subtitle" data-i18n="pricing.subtitle">Profesyonel ekipmanlarla kayağın keyfini
+                    çıkarın</p>
+            </div>
+
+            <div class="pricing-featured">
+                <!-- Hero Deal -->
+                <div class="pricing-hero-card glass-card">
+                    <div class="pricing-hero-content">
+                        <span class="pricing-hero-badge" data-i18n="pricing.dealBadge">SEZONUN FIRSATI</span>
+                        <h3 class="pricing-hero-title" data-i18n="pricing.dealTitle">Tam Set Paket</h3>
+                        <p class="pricing-hero-desc" data-i18n="pricing.dealDesc">Kayak/Snowboard + Kıyafet + Kask +
+                            Gözlük + Baton</p>
+                        <div class="pricing-hero-price">
+                            <span class="amount">1.250 ₺</span>
+                            <span class="period" data-i18n="pricing.perDay">/ gün</span>
+                        </div>
+                        <a href="https://wa.me/905433978825" class="btn btn-primary" data-i18n="pricing.dealCta">
+                            Hemen Kirala
+                        </a>
+                    </div>
+                    <div class="pricing-hero-visual">
+                        <img src="images/logo.png" alt="Ski Point" class="pricing-visual-logo">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Detailed Pricing Table -->
+            <div class="glass-card pricing-table-card">
+                <h3 class="pricing-table-title" data-i18n="pricing.listTitle">Detaylı Fiyat Listesi</h3>
+
+                <div class="pricing-table">
+                    <!-- Equipment Section -->
+                    <div class="pricing-section">
+                        <div class="pricing-section-header">
+                            <span class="section-icon">🎿</span>
+                            <span data-i18n="pricing.equipmentTitle">Ekipman</span>
+                        </div>
+                        <div class="pricing-row">
+                            <span class="item-name" data-i18n="pricing.skiSet">Kayak + Bot</span>
+                            <span class="item-dots"></span>
+                            <span class="item-price">500 ₺</span>
+                        </div>
+                        <div class="pricing-row">
+                            <span class="item-name" data-i18n="pricing.snowboardSet">Snowboard + Bot</span>
+                            <span class="item-dots"></span>
+                            <span class="item-price">700 ₺</span>
+                        </div>
+                        <div class="pricing-row">
+                            <span class="item-name" data-i18n="pricing.skiOnly">Sadece Kayak</span>
+                            <span class="item-dots"></span>
+                            <span class="item-price">350 ₺</span>
+                        </div>
+                        <div class="pricing-row">
+                            <span class="item-name" data-i18n="pricing.snowboardOnly">Sadece Snowboard</span>
+                            <span class="item-dots"></span>
+                            <span class="item-price">400 ₺</span>
+                        </div>
+                        <div class="pricing-row">
+                            <span class="item-name" data-i18n="pricing.skiBoot">Kayak Botu</span>
+                            <span class="item-dots"></span>
+                            <span class="item-price">300 ₺</span>
+                        </div>
+                        <div class="pricing-row">
+                            <span class="item-name" data-i18n="pricing.snowboardBoot">Snowboard Botu</span>
+                            <span class="item-dots"></span>
+                            <span class="item-price">350 ₺</span>
+                        </div>
+                        <div class="pricing-row">
+                            <span class="item-name" data-i18n="pricing.poles">Baton</span>
+                            <span class="item-dots"></span>
+                            <span class="item-price">200 ₺</span>
+                        </div>
+                    </div>
+
+                    <!-- Clothing Section -->
+                    <div class="pricing-section">
+                        <div class="pricing-section-header">
+                            <span class="section-icon">🧥</span>
+                            <span data-i18n="pricing.clothingTitle">Kıyafet & Aksesuar</span>
+                        </div>
+                        <div class="pricing-row">
+                            <span class="item-name" data-i18n="pricing.jacket">Mont</span>
+                            <span class="item-dots"></span>
+                            <span class="item-price">250 ₺</span>
+                        </div>
+                        <div class="pricing-row">
+                            <span class="item-name" data-i18n="pricing.pants">Pantolon</span>
+                            <span class="item-dots"></span>
+                            <span class="item-price">250 ₺</span>
+                        </div>
+                        <div class="pricing-row">
+                            <span class="item-name" data-i18n="pricing.helmet">Kask</span>
+                            <span class="item-dots"></span>
+                            <span class="item-price">200 ₺</span>
+                        </div>
+                        <div class="pricing-row">
+                            <span class="item-name" data-i18n="pricing.goggles">Gözlük</span>
+                            <span class="item-dots"></span>
+                            <span class="item-price">250 ₺</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skipass Section -->
+    <section class="section" id="skipass" style="background: rgba(0,0,0,0.3);">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="skipass.title">Skipass Ücretleri</h2>
+                <p class="section-subtitle" data-i18n="skipass.subtitle">Ejder3200 resmi lift ücretleri</p>
+            </div>
+
+            <div class="glass-card" style="padding: 0; overflow: hidden;">
+                <table class="skipass-table">
+                    <thead>
+                        <tr>
+                            <th data-i18n="skipass.type">Tur Tipi</th>
+                            <th data-i18n="skipass.price">Fiyat</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td data-i18n="skipass.single">Tek Çıkış</td>
+                            <td class="price-cell">175 ₺</td>
+                        </tr>
+                        <tr>
+                            <td data-i18n="skipass.daily">Günlük Sınırsız</td>
+                            <td class="price-cell">1.300 ₺</td>
+                        </tr>
+                        <tr>
+                            <td data-i18n="skipass.night">Gece Kayağı</td>
+                            <td class="price-cell">400 ₺</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="skipass-note">
+                <i class="fa-solid fa-circle-info"></i>
+                <span data-i18n="skipass.note">Kart ücreti 200 ₺ olup fiyatlara dahil değildir. Fiyatlar Ejder3200
+                    tarafından belirlenmekte olup değişiklik gösterebilir.</span>
+            </div>
+
+            <div style="text-align: center; margin-top: 32px;">
+                <a href="skipass.html" class="btn btn-secondary" data-i18n="skipass.details">
+                    <i class="fa-solid fa-list"></i> Tüm Detayları Gör
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Campaigns Section -->
+    <section class="section" id="campaigns">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="campaigns.title">Kampanyalar</h2>
+                <p class="section-subtitle" data-i18n="campaigns.subtitle">Özel fırsatlardan yararlanın</p>
+            </div>
+
+            <div class="campaigns-grid">
+
+
+                <!-- Student Discount -->
+                <div class="campaign-card glass-card">
+                    <span class="campaign-badge student" data-i18n="campaigns.studentBadge">ÖĞRENCİ</span>
+                    <h3 class="campaign-title" data-i18n="campaigns.studentTitle">Öğrencilere Özel</h3>
+                    <p class="campaign-desc" data-i18n="campaigns.studentDesc">
+                        Tüm öğrencilere kayak ekipman kiralama işlemlerinde
+                        <span class="campaign-highlight">%10 İNDİRİM</span> fırsatı.
+                    </p>
+                    <a href="https://wa.me/905433978825?text=Öğrenci%20indirimi%20hakkında%20bilgi%20almak%20istiyorum."
+                        class="btn btn-whatsapp">
+                        <i class="fa-brands fa-whatsapp"></i> <span data-i18n="campaigns.contact">Bilgi Al</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="section" id="reviews" style="background: rgba(0,0,0,0.3);">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="reviews.title">Müşteri Yorumları</h2>
+                <p class="section-subtitle" data-i18n="reviews.subtitle">Misafirlerimiz ne diyor?</p>
+            </div>
+
+            <div class="reviews-grid">
+                <div class="review-card glass-card">
+                    <div class="review-stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-text" data-i18n="reviews.r1">
+                        "Ekipmanlar gerçekten çok kaliteli ve yeniydi. Çalışanlar çok ilgili, özellikle bot seçiminde
+                        çok yardımcı oldular. Kesinlikle tavsiye ederim."
+                    </p>
+                    <div class="review-author">
+                        <div class="review-avatar" style="background: linear-gradient(135deg, #38bdf8, #22d3ee);">M
+                        </div>
+                        <div class="review-info">
+                            <h4>Mehlika Topal</h4>
+                            <span>Google Yorumları</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card glass-card">
+                    <div class="review-stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-text" data-i18n="reviews.r2">
+                        "Fiyatlar pistteki diğer yerlere göre çok daha makul. Erken rezervasyon ile daha da uyguna
+                        geldi. Teşekkürler Ski Point!"
+                    </p>
+                    <div class="review-author">
+                        <div class="review-avatar" style="background: linear-gradient(135deg, #fbbf24, #f59e0b);">B
+                        </div>
+                        <div class="review-info">
+                            <h4>Berat Altun</h4>
+                            <span>Google Yorumları</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card glass-card">
+                    <div class="review-stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-text" data-i18n="reviews.r3">
+                        "Rusya'dan geldik ve servislerinden çok memnun kaldık. İngilizce bilen personel olması büyük
+                        avantaj."
+                    </p>
+                    <div class="review-author">
+                        <div class="review-avatar" style="background: linear-gradient(135deg, #a78bfa, #8b5cf6);">T
+                        </div>
+                        <div class="review-info">
+                            <h4>Tuba Şimşek</h4>
+                            <span>Google Yorumları</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="faq.title">Sıkça Sorulan Sorular</h2>
+            </div>
+
+            <div class="faq-list">
+                <div class="faq-item glass-card" onclick="toggleFaq(this)">
+                    <div class="faq-question">
+                        <span data-i18n="faq.q1">Ekipmanlarınız yeni mi?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p class="faq-answer-inner" data-i18n="faq.a1">
+                            Evet, tüm kayak ve snowboard ekipmanlarımız her sezon yenilenmekte ve her kiralama sonrası
+                            profesyonel bakımdan geçmektedir.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="faq-item glass-card" onclick="toggleFaq(this)">
+                    <div class="faq-question">
+                        <span data-i18n="faq.q2">Önceden rezervasyon yapmalı mıyım?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p class="faq-answer-inner" data-i18n="faq.a2">
+                            Özellikle hafta sonları ve resmi tatillerde yoğunluk yaşanabildiği için web sitemiz veya
+                            WhatsApp üzerinden önceden rezervasyon yapmanızı tavsiye ederiz.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="faq-item glass-card" onclick="toggleFaq(this)">
+                    <div class="faq-question">
+                        <span data-i18n="faq.q3">Kıyafet kiralıyor musunuz?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p class="faq-answer-inner" data-i18n="faq.a3">
+                            Evet; kayak montu, pantolonu, kask ve gözlük gibi tüm kıyafet ve aksesuarları mağazamızdan
+                            kiralayabilirsiniz. Eldivenler hijyen sebebiyle sadece satılmaktadır.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="faq-item glass-card" onclick="toggleFaq(this)">
+                    <div class="faq-question">
+                        <span data-i18n="faq.q4">Kredi kartı geçerli mi?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p class="faq-answer-inner" data-i18n="faq.a4">
+                            Evet, mağazamızda tüm kredi kartları geçerlidir. Ayrıca temassız ödeme imkanımız da
+                            bulunmaktadır.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact" style="background: rgba(0,0,0,0.3);">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="contact.title">İletişim</h2>
+                <p class="section-subtitle" data-i18n="contact.subtitle">Bize ulaşın, hemen yardımcı olalım</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info-card glass-card">
+                    <div class="contact-phone-section">
+                        <div class="contact-label" data-i18n="contact.phoneLabel">Rezervasyon Hattı</div>
+                        <div class="contact-phone">+90 543 397 88 25</div>
+                        <div class="contact-availability">
+                            <span class="dot"></span>
+                            <span data-i18n="contact.availability">Hatlar Açık (09:00 - 21:00)</span>
+                        </div>
+                        <div class="contact-actions">
+                            <a href="tel:+905433978825" class="btn btn-primary">
+                                <i class="fa-solid fa-phone"></i> <span data-i18n="contact.call">Şimdi Ara</span>
+                            </a>
+                            <a href="https://wa.me/905433978825" class="btn btn-whatsapp">
+                                <i class="fa-brands fa-whatsapp"></i> <span data-i18n="contact.whatsapp">WhatsApp</span>
+                            </a>
+                            <a href="https://www.instagram.com/skipointoutdoor?igsh=MTN0eHdnaHFpN281Yg=="
+                                class="btn btn-instagram" target="_blank">
+                                <i class="fa-brands fa-instagram"></i> <span data-i18n="hero.instagram">Instagram</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="contact-details">
+                        <div class="contact-detail-item">
+                            <div class="contact-detail-icon">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div class="contact-detail-text">
+                                <h4 data-i18n="contact.addressLabel">Adres</h4>
+                                <p data-i18n="contact.address">Palandöken Kayak Merkezi, Erzurum</p>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <div class="contact-detail-icon">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div class="contact-detail-text">
+                                <h4 data-i18n="contact.emailLabel">E-posta</h4>
+                                <p>info@skipointoutdoor.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-map-card">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3060.7637289742247!2d41.265523099999996!3d39.9019219!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x406e5f56ff507aed%3A0xc6d38092ec9c9dd!2sSkipoint%20Outdoor%20Kayak%20Kiralama%20%26%20Kayak%20Evi!5e0!3m2!1str!2str!4v1768407112957!5m2!1str!2str"
+                        loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <img src="images/logo.png" alt="Ski Point Outdoor" class="footer-logo">
+            <p class="footer-text" data-i18n="footer.rights">© 2024 Ski Point Outdoor. Tüm hakları saklıdır.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>

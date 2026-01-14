@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ejder3200 Güncel Ski Pass Fiyatları - Ski Point Outdoor">
+    <title>Ski Pass Fiyatları | Ski Point Outdoor</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Rajdhani:wght@300;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .skipass-page-header {
+            padding-top: 120px;
+            padding-bottom: 50px;
+            text-align: center;
+        }
+
+        .skipass-viewer {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+            align-items: center;
+            justify-content: center;
+            min-height: 50vh;
+        }
+
+        .skipass-img {
+            width: 100%;
+            max-width: 100%;
+            border-radius: 20px;
+            box-shadow: 0 0 30px rgba(0, 242, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: transform 0.3s;
+        }
+
+        @media (min-width: 992px) {
+
+            /* Make container wider on PC to allow bigger images */
+            .container.skipass-viewer {
+                max-width: 95%;
+            }
+
+            .skipass-viewer {
+                flex-direction: row;
+                flex-wrap: wrap;
+                align-items: flex-start;
+                gap: 20px;
+            }
+
+            .skipass-img {
+                max-width: 48%;
+                width: auto;
+            }
+        }
+
+        .skipass-img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 50px rgba(0, 242, 255, 0.3);
+            z-index: 10;
+        }
+
+        .refresh-note {
+            margin-top: 30px;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        .source-link {
+            color: var(--primary-neon);
+            text-decoration: underline;
+        }
+    </style>
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-logo">
+                <img src="images/logo.png" alt="Ski Point Outdoor">
+            </a>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html#pricing" class="nav-link" data-i18n="nav.prices">Fiyatlar</a></li>
+                <li><a href="skipass.html" class="nav-link active" data-i18n="nav.skipass">Ski Pass</a></li>
+                <li><a href="index.html#campaigns" class="nav-link" data-i18n="nav.campaigns">Kampanyalar</a></li>
+                <li><a href="piste-durumu.html" class="nav-link highlight" data-i18n="nav.pisteStatus">Pist Durumu</a>
+                </li>
+                <li><a href="index.html#contact" class="nav-link" data-i18n="nav.contact">İletişim</a></li>
+            </ul>
+
+            <div class="nav-right">
+                <div class="lang-selector">
+                    <span class="lang-btn active" onclick="setLanguage('tr')">TR</span>
+                    <span class="lang-sep">|</span>
+                    <span class="lang-btn" onclick="setLanguage('en')">EN</span>
+                    <span class="lang-sep">|</span>
+                    <span class="lang-btn" onclick="setLanguage('ru')">RU</span>
+                </div>
+                <div class="nav-toggle" id="navToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container skipass-page-header">
+        <h1 class="hero-title" style="font-size: 3rem;"><span data-i18n="skipassPage.title">GÜNCEL</span> <span
+                class="neon-text">SKIPASS</span> <span data-i18n="skipassPage.prices">FİYATLARI</span></h1>
+        <p class="hero-subtitle" data-i18n="skipassPage.subtitle">Ejder3200 tarafından yayınlanan resmi fiyat
+            listesidir.</p>
+    </div>
+
+    <section class="container skipass-viewer" id="viewer">
+        <div class="loader-content">
+            <div class="loader-bar">
+                <div class="bar-fill"></div>
+            </div>
+            <p data-i18n="skipassPage.loading">Fiyat Listesi Yükleniyor...</p>
+        </div>
+    </section>
+
+    <section class="container">
+        <div class="refresh-note text-center">
+            <p><i class="fa-solid fa-sync"></i> <span data-i18n="skipassPage.lastCheck">Son Kontrol: </span> <span
+                    id="last-update">...</span></p>
+            <p><span data-i18n="skipassPage.source">Veriler </span> <a
+                    href="https://www.ejder3200.com/Page/S/0/16/SKIPASS-FIYATLARIMIZ" target="_blank"
+                    class="source-link">Ejder3200.com</a> <span data-i18n="skipassPage.sourceSuffix">adresinden
+                    alınmıştır.</span></p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <img src="images/logo.png" alt="Ski Point Outdoor"
+                    style="height: 50px; opacity: 0.8; display: block; margin: 0 auto 20px;">
+            </div>
+            <p data-i18n="footer.rights">&copy; 2024 Ski Point Outdoor.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Re-apply language if set in localStorage or default to TR, 
+            // but since setLanguage is in script.js and run on click, we might need to init it.
+            // Actually script.js doesn't auto-init on load in the previous code I saw.
+            // I should add init logic to script.js later.
+        });
+
+        async function loadSkipassData() {
+            try {
+                const response = await fetch('js/skipass_data.json');
+                const data = await response.json();
+
+                document.getElementById('last-update').innerText = data.last_updated;
+
+                const container = document.getElementById('viewer');
+                container.innerHTML = ''; // Clear loader
+
+                if (data.images && data.images.length > 0) {
+                    data.images.forEach(imgUrl => {
+                        const img = document.createElement('img');
+                        img.src = imgUrl;
+                        img.alt = "Ski Pass Fiyat Listesi";
+                        img.className = "skipass-img glass-panel";
+                        container.appendChild(img);
+                    });
+                } else {
+                    container.innerHTML = '<p>Güncel fiyat listesi bulunamadı. Lütfen resmi siteyi kontrol ediniz.</p>';
+                }
+
+            } catch (error) {
+                console.error("Veri yüklenemedi", error);
+                document.getElementById('viewer').innerHTML = "<p>Veri yüklenirken hata oluştu.</p>";
+            }
+        }
+
+        window.onload = loadSkipassData;
+    </script>
+</body>
+
+</html>

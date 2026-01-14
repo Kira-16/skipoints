@@ -1,0 +1,225 @@
+{
+  "last_updated": "16.12.2025 00:54",
+  "items": [
+    {
+      "name": "Ejder Slope",
+      "status": "closed",
+      "type": "piste"
+    },
+    {
+      "name": "Kuzey Slope",
+      "status": "closed",
+      "type": "piste"
+    },
+    {
+      "name": "Kapıkaya Slope",
+      "status": "closed",
+      "type": "piste"
+    },
+    {
+      "name": "Viranşehir Slope",
+      "status": "closed",
+      "type": "piste"
+    },
+    {
+      "name": "Kızılge&#231;it Slope",
+      "status": "closed",
+      "type": "piste"
+    },
+    {
+      "name": "Eğerli Slope",
+      "status": "closed",
+      "type": "piste"
+    },
+    {
+      "name": "Dadaş Slope",
+      "status": "closed",
+      "type": "piste"
+    },
+    {
+      "name": "Geyik Kaya S",
+      "status": "closed",
+      "type": "piste"
+    },
+    {
+      "name": "5A Slope",
+      "status": "closed",
+      "type": "piste"
+    },
+    {
+      "name": "&#199;ifte Sivri Slope",
+      "status": "closed",
+      "type": "piste"
+    },
+    {
+      "name": "5C Slope",
+      "status": "closed",
+      "type": "piste"
+    },
+    {
+      "name": "Gelincik Slope 6b",
+      "status": "closed",
+      "type": "piste"
+    },
+    {
+      "name": "Gelincik Slope",
+      "status": "closed",
+      "type": "piste"
+    },
+    {
+      "name": "Kardelen Slope",
+      "status": "open",
+      "type": "piste"
+    },
+    {
+      "name": "Bozyokuş Slope",
+      "status": "closed",
+      "type": "piste"
+    },
+    {
+      "name": "Boran Slope",
+      "status": "closed",
+      "type": "piste"
+    },
+    {
+      "name": "Vadi Slope",
+      "status": "closed",
+      "type": "piste"
+    },
+    {
+      "name": "&#199;arık Yırtan S.",
+      "status": "closed",
+      "type": "piste"
+    },
+    {
+      "name": "Fırtına Slope",
+      "status": "closed",
+      "type": "piste"
+    },
+    {
+      "name": "Kırkg&#246;ze Slope",
+      "status": "closed",
+      "type": "piste"
+    },
+    {
+      "name": "Kırkdeğirmen S",
+      "status": "closed",
+      "type": "piste"
+    },
+    {
+      "name": "Dereboğazı",
+      "status": "closed",
+      "type": "piste"
+    },
+    {
+      "name": "Vilayetler Slope 13b",
+      "status": "closed",
+      "type": "piste"
+    },
+    {
+      "name": "Vilayetler Slope 13c",
+      "status": "closed",
+      "type": "piste"
+    },
+    {
+      "name": "Vilayetler Slope 13d",
+      "status": "closed",
+      "type": "piste"
+    },
+    {
+      "name": "Yusufun Dere S",
+      "status": "closed",
+      "type": "piste"
+    },
+    {
+      "name": "15A Slope",
+      "status": "closed",
+      "type": "piste"
+    },
+    {
+      "name": "15B Slope",
+      "status": "closed",
+      "type": "piste"
+    },
+    {
+      "name": "Murat Dedeman",
+      "status": "open",
+      "type": "piste"
+    },
+    {
+      "name": "Half Pipe Slope",
+      "status": "closed",
+      "type": "piste"
+    },
+    {
+      "name": "Slope Style",
+      "status": "closed",
+      "type": "piste"
+    },
+    {
+      "name": "Speed Slope",
+      "status": "closed",
+      "type": "piste"
+    },
+    {
+      "name": "Snowpark",
+      "status": "closed",
+      "type": "piste"
+    },
+    {
+      "name": "Gelincik Slope",
+      "status": "closed",
+      "type": "piste"
+    },
+    {
+      "name": "GONDOL 1",
+      "status": "open",
+      "type": "lift"
+    },
+    {
+      "name": "GONDOL 2",
+      "status": "closed",
+      "type": "lift"
+    },
+    {
+      "name": "A LİFTİ (İlk Adım)",
+      "status": "open",
+      "type": "piste"
+    },
+    {
+      "name": "B LİFTİ (Sultan Tahtı)",
+      "status": "open",
+      "type": "piste"
+    },
+    {
+      "name": "C LİFTİ (Kuzey Lifti)",
+      "status": "closed",
+      "type": "lift"
+    },
+    {
+      "name": "VADİ LİFTİ",
+      "status": "closed",
+      "type": "piste"
+    },
+    {
+      "name": "EJDER LİFTİ",
+      "status": "closed",
+      "type": "piste"
+    },
+    {
+      "name": "ALT HALI",
+      "status": "closed",
+      "type": "lift"
+    },
+    {
+      "name": "DEDEMAN HALI",
+      "status": "closed",
+      "type": "lift"
+    },
+    {
+      "name": "GONDOL HALI",
+      "status": "open",
+      "type": "lift"
+    }
+  ]
+}
